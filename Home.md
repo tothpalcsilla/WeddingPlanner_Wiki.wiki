@@ -35,9 +35,11 @@ Fontos megjegyezni, hogy a pár másik tagjának nem kötelező beregisztrált f
 ![](https://github.com/tothpalcsilla/WeddingPlanner_Wiki/blob/main/images/4_NewWedding_fill.png)  
 
 # Szervezői szerepkör   
-![](https://github.com/tothpalcsilla/WeddingPlanner_Wiki/blob/main/images/bride.gif)  
 
-Az esküvők között akkor jelenik meg olyan elem, amelyben a szerepünk menyasszony, vagy vőlegény, ha egy szervező (a párunk) felvett minket, mint menyasszony/vőlegény a saját esküvő tervünkbe, vagy pedig mi magunk hoztuk létre ezt a tervet.
+| Szervezői szerepkör | |
+|---|---|
+| ![](https://github.com/tothpalcsilla/WeddingPlanner_Wiki/blob/main/images/bride.gif) | Az esküvők között akkor jelenik meg olyan elem, amelyben a szerepünk menyasszony, vagy vőlegény, ha egy szervező (a párunk) felvett minket, mint menyasszony/vőlegény a saját esküvő tervünkbe, vagy pedig mi magunk hoztuk létre ezt a tervet. |
+
 ## Főoldal és főmenü  
 ![](https://github.com/tothpalcsilla/WeddingPlanner_Wiki/blob/main/images/organizer/5_Organizer_Main.png)  
 Egy esküvői tervbe szervezői szerepkörrel belépve a Főoldalra érkezünk. Itt a terv létrehozásakor beállított fénykép, a pár tagjainak neve, és egy visszaszámláló kapott helyet. A visszaszámláló másodpercre pontosan mutatja, mennyi idő van vissza a kitűzött nap első pillanatáig.
@@ -99,4 +101,103 @@ A típusok a következők lehetnek:
 * Telefonos megbeszélés
 * Email egyeztetés  
 ![](https://github.com/tothpalcsilla/WeddingPlanner_Wiki/blob/main/images/organizer/O3_Checklist.png)
+
+## Költségvetés
+A felületen a már ismert kiadásokat rögzíthetik a szervezők, illetve még pontos összeggel nem rendelkező, de becsült értékkel bíró tételeket adhatnak hozzá a listához. Ezeket a listaelemeket később bármikor módosíthatják, megadhatják a pontos összegüket, ha már kiderültek.
+Egy költség felvételekor a költségnek nevet, összeget, pénznemet és csoportot is megadunk. Ezeknek a csoportoknak megfelelően jelennek meg tételek a listában. A csoport címe mellett megjelenik a csoportba tartozó elemek tényleges összköltsége. Ha ez egyelőre nulla egy csoportra, akkor ott nem jelenítünk meg összeget.  
+
+A felület alján egy összesítő táblázatban jelenik meg a teljes kiadások összege (a csoport összegek összesítése).  
+
+## Fényképalbum
+A szervezők itt tudják megnézni a vendégek, illetve a szolgáltatók által készített képeket, valamint fel is tölthetnek a saját készülékükről újabb fotókat a galériába. Így a szervezők, a szolgáltatók és a vendégek egy helyen oszthatják meg egymással a készített képeket.  
+
+Egy képet kiválasztva, azt teljes méretben is megtekinthetik. Itt lapozó mozdulattal mozoghatnak a feltöltött képek között.  
+
+
+Windowson nyilak segítségével navigálhatnak a képek között:  
+
+# Vendég szerepkör
+Az esküvők között akkor jelenik meg új meghívás vendégként, ha egy szervező felvett minket a vendéglistájába, és el is küldte a meghívót.
+## Főoldal és főmenü
+Egy esküvői tervbe vendég szerepkörrel belépve a Főoldalra érkezünk. Itt a terv létrehozásakor beállított fénykép, a pár tagjainak neve, és egy visszaszámláló kapott helyet. A visszaszámláló másodpercre pontosan mutatja, mennyi idő van vissza a kitűzött napig.
+A Főoldalról Android platformon mobilon a hamburger ikonnal hozhatjuk elő a főmenüt, UWP-n és tableten viszont alapból megjelenik a képernyőn.
+A menüben megjelenik a profilkép (ezt applikáció-felhasználóként tároljuk, így nem kell minden esküvői tervben külön beállítani a képet, elég egyszer, és akármelyik esküvőbe megváltoztatva azt, az összes tervben érvénybe lép a változás). Ezen kívül a keresztnév, amivel a szervező felvett minket a vendégek közé, illetve a szerepünk, azaz hogy Vendég.
+A menüpontok ennél a szerepkörnél a következőek:
+* Részvétel
+* Ajándéklista
+* Vendéglista
+* Fényképalbum
+* Zeneszám kérő  
+
+## Részvétel
+A részvétel felület arra szolgál, hogy a vendégek visszaigazolhassák részvételi szándékukat, illetve bármikor módosíthassák is azt. Ezáltal a szervezők által nyomonkövetett vendéglista mindig az aktuális állapotot fogja mutatni.  
+
+A vendég elsőkörben azt kell kiválassza, hogy részt tud-e venni, vagy sem. 
+Ha igen, akkor ki kell töltenie, hány felnőtt, gyerek és csecsemő társaságában teszi azt. A plusz személyeket a keresztnevük megfelelő listába történő felvételével teheti meg. Annak, hogy a plusz személyeket ebbe a három csoportba sorolja a rendszer, több oka van. Először is az ételadagok, másodszor pedig az étteremben a megfelelő méretű gyerekszékek biztosítása miatt van erre szükség, valamint az ültetésnél is külön szempont lehet a kisgyermekesek elhelyezése. 
+Ezen felül itt jelezheti a vendég, ha igényt tart szállásra vagy transzferre. Ha egyikre sincs szüksége, akkor az Egyik sem opciót kell kiválasztania.  
+
+## Ajándéklista 
+Az ajándéklista felületen találhatók a szervezők által felvett ajándékok. A vendégek nyomon követhetik, hogy eddig mely kívánt ajándékokat vásárolta meg valaki, illetve melyeket nem szerezte még be senki, ezzel elősegítve, hogy ne vegyék meg többen ugyanazt az ajándékot. Ezen kívül még blokkolt, azaz lestoppolt állapotban lehetnek az ajándékok. Mindhárom státuszt egy-egy ikonnal jelzi a rendszer. A megvásárolt státuszú ajándékokat ezen kívül át is húzzuk, mivel ezek már biztosan be lettek szerezve.  
+
+A listában megjelenő státuszikonok a következőket jelentik:
+* Szabad
+* Blokkolt
+* Megvásárolt
+Az ajándékok státuszait csak a vendégek látják, a szervezők elől rejtve marad, mely ajándékokat szerezték már be a vendégek, hogy számukra is legyen valami meglepetés.  
+
+## Ajándék
+Itt részletesen láthatjuk az ajándék adatait, melyeket a szervező adott meg (az egyes ajándékok nevét, boltját, és a pontos cikkszámát, leírását, valamint egy képet az ajándékról).
+Ajándékok státuszai:
+* Szabad: Létrehozás után, illetve blokkolás feloldásakor lesz ez a státusz.
+* Blokkolt: Szabad státuszú ajándékot lehet blokkolni.
+* Megvásárolt: Szabad státuszú ajándékot, vagy az általunk blokkolt ajándékot lehet megvásárolt állapotúvá tenni.
+Ha egy vendég blokkoltra, vagy megvásároltra állítja egy ajándék státuszát, akkor azt már a többi vendég számára nem módosítható, csupán a blokkolás feloldása után
+Amikor a szervező felvesz egy új ajándékot a listába, az szabad státusszal kerül felvételre, tulajdonos nélkül. A szabad státuszú ajándékokat egy vendég kiválasztás után blokkolhatja, vagy megvett státuszba is helyezheti. Ekkor az ő azonosítója kerül be az ajándék tulajdonosához.
+Blokkolt státuszból szabad státuszba tehetünk egy ajándékot, ha azt mi blokkoltuk, illetve ugyanebben az esetben megvásároltra állíthatjuk a státuszát.  
+
+## Vendéglista
+Vendégként is megnézhetjük az esküvőre meghívottak listáját, azzal a különbséggel, hogy ezzel a szerepkörrel csak azokat a leendő vendégeket látjuk, akik már visszaigazolták, hogy részt vesznek az eseményen.  
+
+Ugyanannak az esküvőnek a vendéglistája szervezőként és vendégként:  
+
+## Fényképalbum
+A vendégek is hozzáférnek az esküvő fényképalbumához. Itt nem csak megnézni tudják a mások által készített képeket, hanem fel is tölthetnek a saját készülékükről újabb fotókat a galériába. Így a szervezők, a szolgáltatók és a vendégek egy helyen oszthatják meg egymással a készített képeket.  
+
+Egy képet kiválasztva, azt teljes méretben is megtekinthetik. Itt lapozó mozdulattal mozoghatnak a feltöltött képek között.  
+
+
+Windowson nyilak segítségével navigálhatnak a képek között:  
+
+## Zeneszám kérő
+A vendégeknek lehetőségük van zenét kérni az alkalmazáson keresztül. Így akár az esküvő előtt, akár alatta a DJ látja ezeket a kéréseket, és így tudja összeválogatni az esküvő zenéit.
+A felhasználó előadó és cím megadásával (ha nem tudja mindkettőt, megadhatja csak az egyiket is) vehet fel elemeket egy listába. HA minden kívánt zenét hozzáadta a listához, akkor a Küldés gombbal elküldheti a kéréseit a szolgáltatónak.  
+
+
+# Szolgáltatói szerepkör
+## Főoldal és főmenü
+Egy esküvői tervbe szolgáltatóként belépve a Főoldalra érkezünk. Itt a terv létrehozásakor beállított fénykép, a pár tagjainak neve, és egy visszaszámláló kapott helyet. A visszaszámláló másodpercre pontosan mutatja, mennyi idő van vissza a kitűzött napig.
+A Főoldalról Android platformon mobilon a hamburger ikonnal hozhatjuk elő a főmenüt, UWP-n és tableten viszont alapból megjelenik a képernyőn.
+A menüben megjelenik a profilkép (ezt applikáció-felhasználóként tároljuk, így nem kell minden esküvői tervben külön beállítani a képet, elég egyszer, és akármelyik esküvőbe megváltoztatva azt, az összes tervben érvénybe lép a változás). Ezen kívül a keresztnév, amivel a szervező felvett minket a szolgáltatók közé, illetve a szerepünk, azaz hogy Szolgáltató.
+A menüpontok ennél a szerepkörnél két pontra szorítkoznak:
+* Fényképalbum
+* Kért zeneszámok  
+
+## Fényképalbum
+A szolgáltatók itt tölthetik fel a készített képeket (elsősorban a fotósok számára fontos ez a funkció), illetve meg is nézhetik a mások által készített képeket. Így a szervezők, a szolgáltatók és a vendégek egy helyen oszthatják meg egymással a készített képeket.  
+
+Egy képet kiválasztva, azt teljes méretben is megtekinthetik. Itt lapozó mozdulattal mozoghatnak a feltöltött képek között.  
+
+
+Windowson nyilak segítségével navigálhatnak a képek között:  
+
+## Kért zeneszámok
+A szolgáltatói menüpontok között megtalálható a Kért zeneszámok, mely egy olyan listát tartalmaz, amiben azok a számok szerepelnek, melyeket az adott esküvő vendégei kértek.  
+
+A szolgáltató jelezheti magának, hogy melyik kéréseket teljesítette eddig. Egy elemet kiválasztva késznek jelöli azt, ha a felugró biztonsági kérdést megerősíti, miszerint tényleg lejátszotta a dalt (elkerülve ezzel a véletlen kattintásból eredő kipipálásokat). Ha egy kérés teljesült, akkor a szövegét áthúzzuk, a sor végén pedig egy pipát helyezünk el. Így könnyebben átlátható, hogy melyik kérések lettek teljesítve.  
+
+
+
+
+
+
 
