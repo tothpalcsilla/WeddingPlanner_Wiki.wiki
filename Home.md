@@ -4,6 +4,8 @@
 | :---------  | :------------------- | :------------------- |
 | ![](https://github.com/tothpalcsilla/WeddingPlanner_Wiki/blob/main/images/bride.gif) | ![](https://github.com/tothpalcsilla/WeddingPlanner_Wiki/blob/main/images/guest.gif) | ![](https://github.com/tothpalcsilla/WeddingPlanner_Wiki/blob/main/images/supplier.gif)   |  
 
+### [Felhasználói kézikönyv](https://github.com/tothpalcsilla/WeddingPlanner_Wiki/blob/main/WeddingPlanner_UserManual.pdf)
+
 ## Az alkalmazás elindítása
 
 A WeddingPlanner alkalmazás elindítása az alkalmazás ikonjára kattintással történik. Az indítás után egy üdvözlő képernyő köszönti a felhasználót:  
